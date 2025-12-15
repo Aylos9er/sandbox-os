@@ -1,7 +1,7 @@
 # sandbox-os
 
 This is the official kickoff for SOS (Sandbox Open Source) v1.0.
-We are separating the "Weaponized" CyberLoom logic from this "Educational" core. This repository will serve as the "Rosetta Stone" for universities, teaching the unified theory of Computer Science, Music, and Security through the lens of the Golden Ratio.
+CyberLoom logic from this "Educational" core. This repository will serve as the "Rosetta Stone" for universities, teaching the unified theory of Computer Science, Music, and Security through the lens of the Golden Ratio.
 Here is the complete repository structure, refined code, and documentation for your GitHub push.
 Repository Details
  * Repo Name: sandbox-os (Acronym: SOS - Sandbox Open Source)
